@@ -47,4 +47,4 @@ class BubbleSort(SortAlgorithm):
             
             self.i += 1
             self.j = 0
-            return self.step()
+            return {"compare": []}

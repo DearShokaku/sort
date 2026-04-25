@@ -48,7 +48,7 @@ class QuickSort(SortAlgorithm):
                 self.in_partition = True
                 return {"swap": [self.pivot_idx, self.high], "compare": [self.pivot_idx, self.high]}
             else:
-                return self.step()
+                return {"compare": []}
 
         if self.j < self.high:
             self.comparisons += 1
